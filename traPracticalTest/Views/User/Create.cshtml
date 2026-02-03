@@ -1,0 +1,49 @@
+﻿@model traPracticalTest.Models.User
+
+<h2>Add New User</h2>
+
+<form asp-action="Create" asp-controller="User" method="post">
+    <div style="margin-bottom:15px;">
+        <label asp-for="Name" style="font-weight:bold;"></label>
+        <input asp-for="Name" class= "form-control" style = "padding:8px; width:350px;" />
+        <span asp-validation-for= "Name" style = "color:red;" ></span>
+    </div>
+
+    <div style = "margin-bottom:15px;">
+        <label asp-for= "Email" style = "font-weight:bold;" ></label>
+        <input asp-for= "Email" class= "form-control" style = "padding:8px; width:350px;" />
+        <span asp-validation-for= "Email" style = "color:red;" ></span>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <label asp-for="Phone" style="font-weight:bold;"></label>
+        <input asp-for="Phone" class="form-control" style="padding:8px; width:350px;" />
+        <span asp-validation-for="Phone" style="color:red;"></span>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <label asp-for="DateOfBirth" style="font-weight:bold;"></label>
+        <input asp-for="DateOfBirth" class="form-control" style="padding:8px; width:350px;" />
+        <span asp-validation-for="DateOfBirth" style="color:red;"></span>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <label asp-for="Address" style="font-weight:bold;"></label>
+        <input asp-for="Address" class="form-control" style="padding:8px; width:350px;" />
+        <span asp-validation-for="Address" style="color:red;"></span>
+    </div>
+
+
+    <div style = "margin-bottom:15px;">
+        <label asp-for= "Status" style = "font-weight:bold;" ></label>
+        <select asp-for= "Status" style = "padding:8px; width:350px;">
+            <option value = "Active" > Active </option>
+            <option value = "Inactive" > Inactive </option>
+        </select>
+    </div>
+
+    <button type = "submit" style = "background-color:#2E5090; color:white; padding:8px 24px; border:none; border-radius:4px; cursor:pointer;" >
+        Add User
+    </button>
+    <a href = "@Url.Action("Index", "User")" style = "margin-left:15px; color:#888;" > Cancel </a >
+</form>
